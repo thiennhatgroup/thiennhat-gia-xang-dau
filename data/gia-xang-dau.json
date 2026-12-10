@@ -1,9 +1,9 @@
 {
- "cap_nhat": "2026-12-10T00:41:20.636375+00:00",
- "trang_thai": "LECH_NGUON",
+ "cap_nhat": "2026-12-10T15:11:09.126295+00:00",
+ "trang_thai": "FAIL",
  "ky": "12/11/2026",
  "ky_cua_gia": "12/11/2026",
- "ky_bai_moi_nhat": "03/12/2026",
+ "ky_bai_moi_nhat": "10/12/2026",
  "gio_hieu_luc": "15:00",
  "nguon": "webgia + OCR Petrolimex (neo E5)",
  "gia": {
@@ -33,35 +33,11 @@
   }
  },
  "loi": [
-  "OCR đọc được 1 dòng nhưng không dòng nào trùng E5 webgia (17840/18190) — webgia có thể còn ở kỳ cũ. Không đăng.",
-  "Giữ nguyên giá kỳ 12/11/2026; kỳ 03/12/2026 chưa lấy được."
+  "<urlopen error [Errno 104] Connection reset by peer>",
+  "Giữ nguyên giá kỳ 12/11/2026; kỳ 10/12/2026 chưa lấy được."
  ],
  "doi_chieu": {},
- "bai": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-03-12-2026.html",
- "anh": "https://files.petrolimex.com.vn/jpgs/6783dc1271ff449e95b74a9520964169/e04b52f1ac6a4057b47556f4da3b9b76/2026-12-03_14-53-41.jpg",
- "so_dong_ocr": 1,
- "ocr_thu": [
-  {
-   "phong_to": 4,
-   "so_dong": 1,
-   "neo": -1,
-   "dat": false,
-   "ly_do": "không dòng nào trùng E5 của webgia"
-  },
-  {
-   "phong_to": 2,
-   "so_dong": 1,
-   "neo": -1,
-   "dat": false,
-   "ly_do": "không dòng nào trùng E5 của webgia"
-  },
-  {
-   "phong_to": 3,
-   "so_dong": 0,
-   "neo": -1,
-   "dat": false,
-   "ly_do": "không dòng nào trùng E5 của webgia"
-  }
- ],
+ "bai": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-10-12-2026.html",
+ "anh": "https://files.petrolimex.com.vn/jpgs/6783dc1271ff449e95b74a9520964169/3f75e851fbf84b86882cce101f6872e9/2026-12-10_14-41-42.jpg",
  "giu_so_cu_tu": "12/11/2026"
 }
