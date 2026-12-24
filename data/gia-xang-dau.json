@@ -1,67 +1,67 @@
 {
- "cap_nhat": "2026-12-24T07:12:24.278636+00:00",
- "trang_thai": "LECH_NGUON",
- "ky": "12/11/2026",
- "ky_cua_gia": "12/11/2026",
- "ky_bai_moi_nhat": "17/12/2026",
+ "cap_nhat": "2026-12-24T15:43:16.687574+00:00",
+ "trang_thai": "THIEU_R95",
+ "ky": "24/12/2026",
+ "ky_cua_gia": "24/12/2026",
+ "ky_bai_moi_nhat": "24/12/2026",
  "gio_hieu_luc": "15:00",
  "nguon": "webgia + OCR Petrolimex (neo E5)",
  "gia": {
   "E5_R92": {
    "ten": "Xăng E5 RON 92-II",
-   "v1": 19390,
-   "v2": 19770,
+   "v1": 17900,
+   "v2": 18250,
    "nguon": "webgia"
   },
   "DO_0001S": {
    "ten": "Điêzen 0,001S-V",
-   "v1": 28620,
-   "v2": 29190,
+   "v1": 24450,
+   "v2": 24930,
    "nguon": "webgia"
   },
   "DO_005S": {
    "ten": "Điêzen 0,05S-II",
-   "v1": 26820,
-   "v2": 27350,
+   "v1": 22350,
+   "v2": 22790,
    "nguon": "webgia"
   },
   "KERO": {
    "ten": "Dầu hỏa 2-K",
-   "v1": 26400,
-   "v2": 26920,
+   "v1": 22020,
+   "v2": 22460,
    "nguon": "webgia"
   }
  },
  "loi": [
-  "OCR đọc được 4 dòng nhưng không dòng nào trùng E5 webgia (17340/17680) — webgia có thể còn ở kỳ cũ. Không đăng.",
-  "Giữ nguyên giá kỳ 12/11/2026; kỳ 17/12/2026 chưa lấy được."
+  "OCR phóng to x4: neo E5 ở dòng 0, không đủ 2 dòng phía trên cho RON 95 — bỏ RON 95",
+  "OCR phóng to x2: neo E5 ở dòng 1, không đủ 2 dòng phía trên cho RON 95 — bỏ RON 95",
+  "OCR phóng to x3: neo E5 ở dòng 0, không đủ 2 dòng phía trên cho RON 95 — bỏ RON 95"
  ],
  "doi_chieu": {},
- "bai": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-17-12-2026.html",
- "anh": "https://files.petrolimex.com.vn/jpgs/6783dc1271ff449e95b74a9520964169/ea84dc315a96414e92bb90532d6dcfe4/17-12-2026%2014-41-44.jpg",
- "so_dong_ocr": 4,
+ "bai": "https://www.petrolimex.com.vn/ndi/thong-cao-bao-chi/petrolimex-dieu-chinh-gia-xang-dau-tu-15-gio-00-phut-ngay-24-12-2026.html",
+ "anh": "https://files.petrolimex.com.vn/jpgs/6783dc1271ff449e95b74a9520964169/10e335989e554e159871576b8e7a150f/2026-12-24_14-47-09.jpg",
+ "so_dong_ocr": 6,
  "ocr_thu": [
   {
    "phong_to": 4,
-   "so_dong": 4,
-   "neo": -1,
+   "so_dong": 2,
+   "neo": 0,
    "dat": false,
-   "ly_do": "không dòng nào trùng E5 của webgia"
+   "ly_do": "neo E5 ở dòng 0, không đủ 2 dòng phía trên cho RON 95"
   },
   {
    "phong_to": 2,
-   "so_dong": 4,
-   "neo": -1,
+   "so_dong": 6,
+   "neo": 1,
    "dat": false,
-   "ly_do": "không dòng nào trùng E5 của webgia"
+   "ly_do": "neo E5 ở dòng 1, không đủ 2 dòng phía trên cho RON 95"
   },
   {
    "phong_to": 3,
    "so_dong": 3,
-   "neo": -1,
+   "neo": 0,
    "dat": false,
-   "ly_do": "không dòng nào trùng E5 của webgia"
+   "ly_do": "neo E5 ở dòng 0, không đủ 2 dòng phía trên cho RON 95"
   }
- ],
- "giu_so_cu_tu": "12/11/2026"
+ ]
 }
